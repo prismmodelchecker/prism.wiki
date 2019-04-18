@@ -4,6 +4,7 @@
 
 * Get latest version: `git pull`
 * Make sure all commits are documented in `CHANGELOG.txt`
+* Add version number and release date to `CHANGELOG.txt`
 * Make sure `prism -help` is up-to-date with all commits
 * Set new version number in `prism/Version.java`
 * Commit/push
@@ -62,3 +63,9 @@ make clean_all && make ARCH=
 ```
 
 The build process works in the same way under Windows (compiling from within Cygwin), but this also requires [NSIS](https://sourceforge.net/projects/nsis/) to be installed (and `makensis` to be in your path).
+
+## Publishing a Release
+
+* Push source/binary release files to the web site
+* Update download page
+* Upload new version of online manual (unison)
