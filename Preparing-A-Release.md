@@ -1,6 +1,47 @@
+## Preliminary Steps for Public Releases
+
+**1. Final checks/changes to code**
+
+* Get latest version: `git pull`
+* Make sure all commits are documented in `CHANGELOG.txt`
+* Make sure `prism -help` is up-to-date with all commits
+* Set new version number in `prism/Version.java`
+* Commit/push
+
+**2. Update manual**
+
+* Document changes or new features (on [local copy](http://prismmodelchecker.localhost/manual/))
+* Set version number on [Main/Welcome](http://prismmodelchecker.localhost/manual/Main/Welcome?action=edit) and  [Main/AllOnOnePage](http://prismmodelchecker.localhost/manual/Main/AllOnOnePage?action=edit)
+* Download local copy (`make doc`) and commit/push
+
+## Building a Source Distribution
+
+A source distribution is built from a local git checkout.
+From the `prism` directory, where PRISM is usually, compiled, run:
+
+```
+make release_source
+```
+
+This assembles all the files needed into, for example, `release/prism-4.5-src.tar.gz`. This is done by taking an archive of the local `master` branch on `git`. You can change the branch if you wish, e.g.:
+
+```
+make release_source BRANCH=HEAD
+make release_source BRANCH=newfeature
+```
+
+By default, the version number (4.5 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
+
+```
+make release_source VERSION=4.4.1
+make release_source BRANCH=newfeature VERSION=newfeature
+```
+
 ## Building a Binary Distribution
 
-Building a binary distribution is straightforward. From the `prism` directory, where PRISM is usually, compiled, run:
+A source distribution is built from a local copy of source,
+either an unzipped source release or a local git checkout.
+From the `prism` directory, where PRISM is usually, compiled, run:
 
 ```
 make release
