@@ -18,7 +18,7 @@ It should be relatively straightforward to set up [Eclipse](https://www.eclipse.
 
   * **Classpath:** You should already have the necessary jar files set up because Eclipse reads these from the existing `.classpath` file when you create the project. If you want to run the GUI from Eclipse, you'll need to add the `prism` subdirectory (from "Advanced... | Add Folders") so that icons/images are found at run-time.
 
-  * **Environment:** Create a new environment variable whose name is `LD_LIBRARY_PATH` (on Linux) or `DYLD_LIBRARY_PATH` (on Mac) and whose value is `prism/lib`. Make sure "Append environment to native environment" is selected (it should be by default). This will allow Eclipse to find PRISM's native shared libraries (through JNI at runtime). This assumes that you use the top-level directory as a working directory at runtime. If you prefer to use `prism`, directory, use `lib` instead for the environment variable.
+  * **Environment:** Create a new environment variable whose name is `LD_LIBRARY_PATH` (on Linux) or `DYLD_LIBRARY_PATH` (on Mac) and whose value is `prism/lib`. Make sure "Append environment to native environment" is selected (it should be by default). This will allow Eclipse to find PRISM's native shared libraries (through JNI at runtime). This assumes that you use the top-level directory as a working directory at runtime. If you prefer to use the `prism` subdirectory, use `lib` instead for the environment variable.
 
 ## Code formatting
 
