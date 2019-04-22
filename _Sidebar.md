@@ -1,5 +1,5 @@
-[Home](Home)
-[Setting up Eclipse](Setting-up-Eclipse)
+* ```[Home](Home)```
+* ```[Setting up Eclipse](Setting-up-Eclipse)```
 
 * [Regression Testing](Regression-Testing)
 * [Style and Compliance](Style-and-Compliance)
