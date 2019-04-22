@@ -105,6 +105,6 @@ There is a framework for performing sanity checks for the symbolic MTBDD operati
 Some examples for checks that are performed:
 
 * For the `JDD` methods, some checks on the arguments are performed. As an example, for the methods that expect 0/1-MTBDDs such as `And`, `Or` or for the first argument of `ITE`, it is checked that the arguments are actually 0/1-MTBDDs.
-* For the graph-based methods in [`mtbdd.PrismMTBDD``](https://github.com/prismmodelchecker/prism/blob/master/prism/src/mtbdd/PrismMTBDD.java) such as the Prob0, Prob1, Prob0E, etc computations, it is checked that the transition matrix is actually a function over the correct BDD-variables and that the state sets for the until formula are contained inside the reachable state space of the model. The latter is a requirement for those methods to work correctly.
+* For the graph-based methods in [`mtbdd.PrismMTBDD`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/mtbdd/PrismMTBDD.java) such as the Prob0, Prob1, Prob0E, etc computations, it is checked that the transition matrix is actually a function over the correct BDD-variables and that the state sets for the until formula are contained inside the reachable state space of the model. The latter is a requirement for those methods to work correctly.
 
 It is ongoing work to add additional sanity checks to the existing code base.
