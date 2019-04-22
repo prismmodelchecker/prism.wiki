@@ -108,6 +108,12 @@ PRISM has a regression test suite, which is built into the main PRISM repository
 
 https://github.com/prismmodelchecker/prism/tree/master/prism-tests
 
+You can trigger a full run of the regression test suite by running:
+
+```bash
+make tests
+```
+
 Tests are grouped into directories. A test usually comprises a model file (e.g. `model.nm`) and an accompanying properties file (e.g. `model.nm.props`) annotated with expected results. Optionally, there may be a file containing some command-line arguments needed to run the test (e.g. `model.nm.props.args`). Multiple lines in the `.args` file yield multiple tests.
 
 This structure is designed to allow easy automatic testing using the `prism-auto` script, found in the `etc/scripts` directory of PRISM distributions. For example:
@@ -166,9 +172,3 @@ prism-auto -m -t --test-all .
 ```
 
 Type `prism-auto -help` to see more available options.
-
-You can trigger a full run of the regression test suite by running:
-
-```bash
-make tests
-```
