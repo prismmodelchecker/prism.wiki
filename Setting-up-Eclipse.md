@@ -1,0 +1,25 @@
+It should be relatively straightforward to set up [Eclipse](https://www.eclipse.org/downloads/) to work with the PRISM code base (much of the development of PRISM is done within Eclipse). Proceed as follows:
+
+## Compiling the code
+
+* If you haven't gone so already, get the PRISM source code. The easiest way to do this is to clone the main repo: https://github.com/prismmodelchecker/prism
+
+* Build PRISM from the command line **before** you import into Eclipse. This is to get the C/C++ code built, which won't be compiled by Eclipse. This should just require you to `cd` into the `prism` subdirectory and run `make`. See the [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions) if you have problems. 
+
+* Now, create a new Java project in Eclipse, choosing to use the existing PRISM directory rather than creating a new one (untick "Use default location" in recent versions of Eclipse). Eclipse should read from the `.classpath` and `.project` files contained in PRISM source code distributions, which will configure the project for you. (Primarily, this sets the output folder to `classes`, which is where PRISM expects compiled code to be put, and sets up the classpath.)
+
+* You probably now want to re-compile PRISM's Java code using Eclipse (select "Project | Clean...") to check that everything is working and to make sure that the code gets compiled with debugging info.
+
+## Running the code
+
+* If you want to run/debug PRISM from PRISM, there are a few more steps. Create a new "Java Application" item from the "Run Configuration" dialog and set up the following:
+
+  * **Main class:** Use `prism.PrismCL` for command-line PRISM or `userinterface.GUIPrism` for the GUI.
+
+  * **Classpath:** You should already have the necessary jar files set up because Eclipse reads these from the existing `.classpath` file when you create the project. If you want to run the GUI from Eclipse, you'll need to add the top-level project directory (from "Advanced... | Add Folders") so that icons/images are found at run-time.
+
+  * **Environment:** Create a new environment variable whose name is `LD_LIBRARY_PATH` (on Linux) or `DYLD_LIBRARY_PATH` (on Mac) and whose value is `:lib`. Make sure "Append environment to native environment" is selected (it should be by default). This will allow Eclipse to find PRISM's native shared libraries (through JNI at runtime). Under Windows, you can use `PATH` and `;lib` instead.
+
+## Code formatting
+
+If you use Eclipse's code formatting functionality and want to write Java code that is consistent in style with PRISM, you can use our Eclipse configuration file. Go to "Java | Code Style | Formatting" in the Eclipse preferences, click "Import..." and then select the file `prism-eclipse-formatter.xml` which can be found in the `etc` directory of PRISM source distributions.
