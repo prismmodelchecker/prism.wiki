@@ -2,7 +2,7 @@ It should be relatively straightforward to set up [Eclipse](https://www.eclipse.
 
 ## Compiling the code
 
-* If you haven't gone so already, get the PRISM source code. The easiest way to do this is to clone the main repo: https://github.com/prismmodelchecker/prism
+* If you haven't done so already, get the PRISM source code. The easiest way to do this is to clone the main repo: https://github.com/prismmodelchecker/prism
 
 * Build PRISM from the command line **before** you import into Eclipse. This is to get the C/C++ code built, which won't be compiled by Eclipse. This should just require you to `cd` into the `prism` subdirectory and run `make`. See the [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions) if you have problems. 
 
