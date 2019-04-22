@@ -4,7 +4,7 @@ It should be relatively straightforward to set up [Eclipse](https://www.eclipse.
 
 * If you haven't done so already, get the PRISM source code. The easiest way to do this is to clone the main repo: https://github.com/prismmodelchecker/prism
 
-* Build PRISM from the command line **before** you import into Eclipse. This is to get the C/C++ code built, which won't be compiled by Eclipse. This should just require you to `cd` into the `prism` subdirectory and run `make`. See the [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions) if you have problems. 
+* Build PRISM from the command line **before** you import into Eclipse. This is to get the C/C++ code built, which won't be compiled by Eclipse. This should just require you to `cd` into the `prism` subdirectory and run `make`. See the [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions#source) if you have problems. 
 
 * Now, create a new Java project in Eclipse, choosing to use the existing PRISM directory rather than creating a new one (untick "Use default location" in recent versions of Eclipse). Eclipse should read from the `.classpath` and `.project` files contained in PRISM source code distributions, which will configure the project for you. (Primarily, this sets the output folder to `classes`, which is where PRISM expects compiled code to be put, and sets up the classpath.)
 
