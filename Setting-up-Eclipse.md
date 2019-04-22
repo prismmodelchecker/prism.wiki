@@ -22,4 +22,4 @@ It should be relatively straightforward to set up [Eclipse](https://www.eclipse.
 
 ## Code formatting
 
-If you use Eclipse's code formatting functionality and want to write Java code that is consistent in style with PRISM, you can use our Eclipse configuration file. Go to "Java | Code Style | Formatting" in the Eclipse preferences, click "Import..." and then select the file `prism-eclipse-formatter.xml` which can be found in the `prism/etc` directory of PRISM source distributions.
+If you use Eclipse's code formatting functionality and want to write Java code that is consistent in style with PRISM, you can use our Eclipse configuration file. Go to "Java | Code Style | Formatting" in the Eclipse preferences, click "Import..." and then select the file [`prism-eclipse-formatter.xml`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/prism-eclipse-formatter.xml) which can be found in the `prism/etc` directory of PRISM source distributions.
