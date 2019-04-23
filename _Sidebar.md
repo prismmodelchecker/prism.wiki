@@ -1,6 +1,7 @@
 * ### [Home](Home)
 * ### [Setting up Eclipse](Setting-up-Eclipse)
 * ### [Regression Testing](Regression-Testing)
+* ### [Benchmarking](Benchmarking)
 * ### [Style and Compliance](Style-and-Compliance)
 * ### [Debugging](Debugging)
 * ### [Tips for Symbolic Code](Tips-for-Symbolic-Code)
