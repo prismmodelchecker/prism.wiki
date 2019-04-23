@@ -29,3 +29,23 @@ The source code for [PRISM-games](http://www.prismmodelchecker.org/games) is her
 * https://github.com/prismmodelchecker/prism-games
 
 The latest code from the main PRISM repo is merged into this periodically.
+
+## Branches and merging
+
+For the [main repo](https://github.com/prismmodelchecker/prism),
+we use a linear git history, rebasing rather than merging when
+feature branches are incorporated. There is no specific policy
+for retaining/updating the timestamps of the original commits.
+
+The [PRISM-games repo](https://github.com/prismmodelchecker/prism-games)
+is periodically updated to incorporate updates from the main PRISM repo.
+This is done via merging, not rebasing, since some parts of the codebase have diverged a little.
+
+The [prism-ext](https://github.com/prismmodelchecker/prism-ext) repo
+is used for hosting public snapshots (e.g. for tool competitions)
+or publicly released extensions (e.g. [PRISM-pomdps](https://github.com/prismmodelchecker/prism-ext/tree/pomdps)).
+
+The [CUDD repo](https://github.com/prismmodelchecker/cudd) is used to keep track of the modifications
+we have made to the [CUDD](http://vlsi.colorado.edu/~fabio/CUDD/) (MT)BDD library.
+
+
