@@ -15,6 +15,10 @@ Here is [an example](https://github.com/prismmodelchecker/prism/commit/15482e845
 See below for details of the mechanisms for specifying tests
 and of the test suite itself.
 
+During development of a feature branch, it's also common to put some tests in a directory `prism/tests`.
+These are also triggered by `make tests` (or can be triggered in isolation with `make testslocal`).
+These can then be migrated to the main `prism-tests` directory when stable.
+
 ## Test mode
 
 PRISM has some built-in support for testing.
