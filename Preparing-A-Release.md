@@ -1,4 +1,12 @@
-## Preliminary Steps for Public Releases
+These notes are primarily intended for reference by the PRISM development team
+when building and distributing public releases.
+But, if you are developing your own extension of PRISM and want to package
+up releases of it, then the sections 
+[Building a source distribution](#Building-a-source-distribution)
+and [Building a binary distribution](#Building-a-binary-distribution)
+may be helpful.
+
+## Preliminary steps for public releases
 
 **1. Final checks/changes to code**
 
@@ -15,7 +23,7 @@
 * Set version number on [Main/Welcome](http://prismmodelchecker.localhost/manual/Main/Welcome?action=edit) and  [Main/AllOnOnePage](http://prismmodelchecker.localhost/manual/Main/AllOnOnePage?action=edit)
 * Download local copy (`make doc`) and commit/push
 
-## Building a Source Distribution
+## Building a source distribution
 
 A source distribution is built from a local git checkout.
 From the `prism` directory, where PRISM is usually, compiled, run:
@@ -38,9 +46,9 @@ make release_source VERSION=4.4.1
 make release_source BRANCH=newfeature VERSION=newfeature
 ```
 
-## Building a Binary Distribution
+## Building a binary distribution
 
-A source distribution is built from a local copy of source,
+A source distribution is built from a local copy of the source,
 either an unzipped source release or a local git checkout.
 From the `prism` directory, where PRISM is usually, compiled, run:
 
