@@ -1,6 +1,23 @@
+PRISM has a regression test suite, which is built into the main PRISM repository,
+in the [`prism-tests`](https://github.com/prismmodelchecker/prism/tree/master/prism-tests) directory.
+
+You can trigger a full run of the regression test suite by running:
+
+```bash
+make tests
+```
+
+This is used for continuous integration on [GithHub](https://github.com/prismmodelchecker/prism),
+for example to automatically check commits and PRs.
+If you are submitting a PR, you should typically include a new test (or tests) in `prism-tests`, as appropriate.
+There is a specific [`bugfixes`](https://github.com/prismmodelchecker/prism/tree/master/prism-tests/bugfixes) subdirectory for PRs that fix bugs.
+Here is [an example](https://github.com/prismmodelchecker/prism/commit/15482e84580a41cc4b4d57ba0dd313ff27e7c03f#diff-9b858b09588d3023d8698855a3bcec99).
+See below for details of the mechanisms for specifying tests
+and of the test suite itself.
+
 ## Test mode
 
-PRISM has some built-in support for regression testing.
+PRISM has some built-in support for testing.
 In particular, the command-line version of the tool has a _test mode_,
 enabled by using the `-test` switch.
 When in test mode, PRISM looks for the expected result of each property that it is checking,
@@ -102,17 +119,10 @@ or:
 Pmax=? [ F s=2 ];
 ```
 
-## Automated testing
+## Regression test suite
 
-PRISM has a regression test suite, which is built into the main PRISM repository:
-
-https://github.com/prismmodelchecker/prism/tree/master/prism-tests
-
-You can trigger a full run of the regression test suite by running:
-
-```bash
-make tests
-```
+The [regression test suite](https://github.com/prismmodelchecker/prism/tree/master/prism-tests),
+as used by `make tests` is in the `prism-tests` directory.
 
 Tests are grouped into directories. A test usually comprises a model file (e.g. `model.nm`) and an accompanying properties file (e.g. `model.nm.props`) annotated with expected results. Optionally, there may be a file containing some command-line arguments needed to run the test (e.g. `model.nm.props.args`). Multiple lines in the `.args` file yield multiple tests.
 
