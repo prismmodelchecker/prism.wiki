@@ -21,8 +21,8 @@ and the source code versions are also available as
 
 These scripts for setting up PRISM on a fresh OS/VM are also useful:
 
-* https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu
-* https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-rhel
+* [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu)
+* [`prism-install-rhel`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-rhel)
 
 The [prism-api](https://github.com/prismmodelchecker/prism-api) repo
 contains examples of how to connect to PRISM programmatically:
