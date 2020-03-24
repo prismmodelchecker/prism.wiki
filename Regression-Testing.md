@@ -146,7 +146,7 @@ recursively finds all tests in the current directory and runs PRISM in test mode
 
 When in test mode, `prism-auto` will also look for exported files (i.e. anything that is an argument of a switch starting `-export...`), and check it against a file containing the expected output, which should be present in the current directory. If you want to run a test that does not need a properties file, create a matching file ending in `.test`, for example `model.nm.test` or `model.nm.somename.test`, containing the required command-line arguments (as in a `.args` file).
 
-You can use other features of `prism-auto` too, for example, you can run the tests using a different version of PRISM:
+You can use other features of `prism-auto` too, for example, you can run the tests using a different version of PRISM, using `-p` (or `--prog`):
 
 ```bash
 prism-auto -m -t -p /my/branch/of/prism .
