@@ -56,7 +56,7 @@ prism ./model2.prism ./p2.props
 
 ### Constants and Arguments
 
-Often, command-line switches will need to provided to PRISM for model checking.
+Often, command-line switches will need to be provided to PRISM for it to run.
 A common example of this is the provision of values for constants using the `-const` switch.
 Switches needed for a particular model or property can be provided in an accompanying `.args` file.
 For example, if `model2.prism.args` contains the single line `-const N=2`, then `prism-auto .` will run:
