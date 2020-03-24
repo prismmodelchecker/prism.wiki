@@ -96,7 +96,17 @@ prism model2.prism -const N=3 ./p2.props
 ```
 
 An alternative approach for specifying a set of models and accompanying switches
-is to provide a `models` file (this is done, for example, in the
+is to provide a `models` file, and then run `prism-auto` on the directory 
+(e.g., `prism-auto .`).
+This is done, for example, in the
 [PRISM benchmark suite](https://www.prismmodelchecker.org/benchmarks/).
+Here is an example `models` file:
 
+```
+model1.prism -const M=5
+model2.prism -const N=2
+model2.prism -const N=3
+```
 
+Note that the models listed in this file can be a subset of the ones in the directory,
+and this overrides the default behaviour or using all models.
