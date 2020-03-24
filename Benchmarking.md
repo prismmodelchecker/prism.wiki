@@ -20,7 +20,7 @@ prism-auto model1.prism
 
 This finds any properties files in the same directory as `model1.prism`
 and calls PRISM to check each one against the model.
-You can also see what would be run with this command using the `-e` (or ``--echo) switch:
+You can also see what would be run with this command using the `-e` (or `--echo`) switch:
 
 ```bash
 prism-auto -e model1.prism
