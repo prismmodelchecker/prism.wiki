@@ -142,7 +142,7 @@ runs PRISM in test mode on a specific test, and:
 prism-auto -m -t .
 ```
 
-recursively finds all tests in the current directory and runs PRISM in test mode on all of them. The `-m` tells PRISM to look for properties files that have names matching each model, as in the example names above. The `-t` switch enables test mode and also suppresses all output except for the result of testing.
+recursively finds all tests in the current directory and runs PRISM in test mode on all of them. The `-m` (or `--matching`) tells `prism-auto` to look for properties files that have names matching each model, as in the example names above. The `-t` (or `--test`) switch enables test mode and also suppresses all output except for the result of testing.
 
 When in test mode, `prism-auto` will also look for exported files (i.e. anything that is an argument of a switch starting `-export...`), and check it against a file containing the expected output, which should be present in the current directory. If you want to run a test that does not need a properties file, create a matching file ending in `.test`, for example `model.nm.test` or `model.nm.somename.test`, containing the required command-line arguments (as in a `.args` file).
 
@@ -152,7 +152,7 @@ You can use other features of `prism-auto` too, for example, you can run the tes
 prism-auto -m -t -p /my/branch/of/prism .
 ```
 
-or you can pass additional argument(s) to PRISM, such as:
+or you can pass additional argument(s) to PRISM using `-x` (or `--extra`), e.g.:
 
 ```bash
 prism-auto -m -t -x -s .
@@ -163,7 +163,7 @@ prism-auto -m -t -x "-s -gs" .
 ```
 
 You can achieve the same thing by providing a global `.args` file. For example, create a file called `test.args` with one line "`-s -gs`"
-and then specify this to `prism-auto` using the `-a` switch:
+and then specify this to `prism-auto` using the `-a` (or `--args`) switch:
 
 ```bash
 prism-auto -m -t -a test.args .
@@ -171,7 +171,7 @@ prism-auto -m -t -a test.args .
 
 If the global `.args` file contains multiple lines, then prism is executed once for each line.
 
-Use `-e` to just echo the test commands to the terminal, rather than execute them:
+Use `-e` (or `--echo`) to just echo the test commands to the terminal, rather than execute them:
 
 ```bash
 prism-auto -m -t -e .
