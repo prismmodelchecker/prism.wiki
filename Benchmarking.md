@@ -1,6 +1,6 @@
 ### The `prism-auto` script
 
-The PRISM distribution includes a script (in `etc/scripts`) called [`prism-auto`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-auto) designed to facilitate [benchmarking(Benchmarking) and [regression testing](Regression-Testing).
+The PRISM distribution includes a script (in `etc/scripts`) called [`prism-auto`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-auto) designed to facilitate [benchmarking](Benchmarking) and [regression testing](Regression-Testing).
 It is used to automatically run a set of calls to PRISM (or any other executable that accepts the same inputs).
 
 Typically, each call to PRISM requires a model file and a properties file containing one or more properties.
