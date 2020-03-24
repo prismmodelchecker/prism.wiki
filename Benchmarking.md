@@ -68,13 +68,13 @@ prism ./model2.prism -const N=2 ./p1.props
 prism ./model2.prism -const N=2 ./p2.props
 ```
 
-and if `p2.props.args` additionally contains `-const T=2`, then the result will be:
+and if `p2.props.args` additionally contains `-const T=10`, then the result will be:
 
 ```bash
 prism ./model1.prism ./p1.props
-prism ./model1.prism ./p2.props -const T=2
+prism ./model1.prism ./p2.props -const T=10
 prism ./model2.prism -const N=2 ./p1.props
-prism ./model2.prism -const N=2 ./p2.props -const T=2
+prism ./model2.prism -const N=2 ./p2.props -const T=10
 ```
 
 Each line of the `.args` file can contain as many switches/arguments as needed.
