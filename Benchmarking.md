@@ -88,13 +88,16 @@ For example, if `model2.prism.args` contains:
 
 then `prism-auto model2.prism` will run:
 
-```bazh
+```bash
 prism model2.prism -const N=2 ./p1.props
 prism model2.prism -const N=2 ./p2.props
 prism model2.prism -const N=3 ./p1.props
 prism model2.prism -const N=3 ./p2.props
 ```
 
+An alternative approach for specifying a set of models and accompanying switches
+is to provide a `models` file (this is done, for example, in the
+[https://www.prismmodelchecker.org/benchmarks/](PRISM benchmark suite).
 
 
 
