@@ -5,9 +5,11 @@ It is used to automatically run a set of calls to PRISM (or any other executable
 Typically, each call to PRISM requires a model file and a properties file containing one or more properties.
 `prism-auto` runs in one of two modes. The first (the default) is for _benchmarking_, which usually runs multiple properties against multiple models.
 The second is for _regression testing_ and usually checks one or more models, each with an associated properties file -
-for example, a model `model.nm` and properties file `model.nm.props`. The latter is enabled using the switches `-m` (to find matching model/properties files) and `-t` (which performs regression testing). See the section [Regression Testing](Regression-Testing) for details.
+for example, a model `model.nm` and properties file `model.nm.props`. The latter is enabled using the switches `-m` (or `--matching`), to find matching model/properties files, and `-t` (or `--test`), which performs regression testing. See the section [Regression Testing](Regression-Testing) for details.
 
-The basic usage is:
+### Benchmarking with `prism-auto`
+
+The basic usage of `prism-auto` for benchmarking is just:
 
 ```bash
 prism-auto model.nm
