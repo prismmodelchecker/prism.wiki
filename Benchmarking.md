@@ -8,7 +8,7 @@ Typically, each call to PRISM requires a model file and a properties file contai
 The second is for _regression testing_ and usually checks one or more models, each with an associated properties file -
 for example, a model `model.prism` and properties file `model.prism.props`. The latter is enabled using the switches `-m` (or `--matching`), to find matching model/properties files, and `-t` (or `--test`), which performs regression testing. See the section [Regression Testing](Regression-Testing) for details.
 
-### Benchmarking with `prism-auto`
+### Basic Benchmarking with `prism-auto`
 
 Consider a directory containing two PRISM model files, `model1.prism` and `model2.prism`,
 and two properties files, `p1.props` and `p2.props`.
@@ -53,3 +53,48 @@ prism ./model1.prism ./p2.props
 prism ./model2.prism ./p1.props
 prism ./model2.prism ./p2.props
 ```
+
+### Constants and Arguments
+
+Often, command-line switches will need to provided to PRISM for model checking.
+A common example of this is the provision of values for constants using the `-const` switch.
+Switches needed for a particular model or property can be provided in an accompanying `.args` file.
+For example, if `model2.prism.args` contains the single line `-const N=2`, then `prism-auto .` will run:
+
+```bash
+prism ./model1.prism ./p1.props
+prism ./model1.prism ./p2.props
+prism ./model2.prism -const N=2 ./p1.props
+prism ./model2.prism -const N=2 ./p2.props
+```
+
+and if `p2.props.args` additionally contains `-const T=2`, then the result will be:
+
+```bash
+prism ./model1.prism ./p1.props
+prism ./model1.prism ./p2.props -const T=2
+prism ./model2.prism -const N=2 ./p1.props
+prism ./model2.prism -const N=2 ./p2.props -const T=2
+```
+
+Each line of the `.args` file can contain as many switches/arguments as needed.
+Multiple lines will result in multiple calls to PRISM.
+For example, if `model2.prism.args` contains:
+
+```
+-const N=2
+-const N=3
+```
+
+then `prism-auto model2.prism` will run:
+
+```bazh
+prism model2.prism -const N=2 ./p1.props
+prism model2.prism -const N=2 ./p2.props
+prism model2.prism -const N=3 ./p1.props
+prism model2.prism -const N=3 ./p2.props
+```
+
+
+
+
