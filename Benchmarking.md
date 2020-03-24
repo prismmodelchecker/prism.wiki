@@ -34,15 +34,15 @@ prism model1.prism ./p2.props
 ```
 
 In fact, `prism-auto` can take multiple files or directories as arguments.
-For directories, it will scan for all models in directory (be default, recursively).
+For directories, it will scan for all models in the directory (by default, recursively).
 So the following are equivalent here:
 
 ```bash
-prism-auto -e .
+prism-auto .
 ```
 
 ```bash
-prism-auto -e model1.prism model2.prism
+prism-auto model1.prism model2.prism
 ```
 
 and would execute:
