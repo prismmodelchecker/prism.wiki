@@ -8,7 +8,7 @@ Typically, each call to PRISM requires a model file and a properties file contai
 The second is for _regression testing_ and usually checks one or more models, each with an associated properties file -
 for example, a model `model.prism` and properties file `model.prism.props`. The latter is enabled using the switches `-m` (or `--matching`), to find matching model/properties files, and `-t` (or `--test`), which performs regression testing. See the section [Regression Testing](Regression-Testing) for details.
 
-### Basic Benchmarking with `prism-auto`
+### Running `prism-auto`
 
 Consider a directory containing two PRISM model files, `model1.prism` and `model2.prism`,
 and two properties files, `p1.props` and `p2.props`.
@@ -54,11 +54,11 @@ prism ./model2.prism ./p1.props
 prism ./model2.prism ./p2.props
 ```
 
-### Constants and Arguments
+### Specifying Models, Constants and Arguments
 
 Often, command-line switches will need to be provided to PRISM for it to run.
-A common example of this is the provision of values for constants using the `-const` switch.
-Switches needed for a particular model or property can be provided in an accompanying `.args` file.
+A common example of this is the provision of values for constants in a model or property using the `-const` switch.
+The arguments needed for a particular model or property can be provided in an accompanying `.args` file.
 For example, if `model2.prism.args` contains the single line `-const N=2`, then `prism-auto .` will run:
 
 ```bash
@@ -110,3 +110,11 @@ model2.prism -const N=3
 
 Note that the models listed in this file can be a subset of the ones in the directory,
 and this overrides the default behaviour or using all models.
+
+Lines in `.args` or `models` files starting with `#` are ignored by `prism-auto`.
+This can be used either to add comments to the files,
+or to temporarily disable a model/argument.
+
+### Basic Benchmarking with `prism-auto`
+
+
