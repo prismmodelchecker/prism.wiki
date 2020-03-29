@@ -200,7 +200,8 @@ prism-log-extract logs --groupby=log_dir --groupkey=benchmark --fields=time_chec
 
 The result will be a CSV file, where each row is for a different benchmark
 (as specified by `--groupkey`) and where the `time_check` field is listed for
-each different value of the `pow`, `jac`, and `gs`, which are the subdirectories
+each different log directory name (as specified by `--groupby`);
+these are `pow`, `jac`, and `gs`, which are the subdirectories
 created by `prism-auto`. So `times.csv` looks ike:
 
 ```
