@@ -119,4 +119,4 @@ or to temporarily disable a model/argument.
 ### Benchmarking with `prism-auto`
 
 Benchmarking typically involves comparing two or more ways of performing the same model checking task.
-`prism-auto`, in conjunction with the script (prism-log-extract)[https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-log-extract], makes this process easy to automate.
+`prism-auto`, in conjunction with the script [`prism-log-extract`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-log-extract), makes this process easy to automate.
