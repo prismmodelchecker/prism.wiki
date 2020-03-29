@@ -132,3 +132,11 @@ where `args` is a file containing the lines:
 -jac
 -jor -omega 0.9
 ```
+
+This runs PRISM on all model/property combinations in the current directory
+three times, using each of the three sets of command-line switches in the `args` file.
+The output of each run is stored in a separate log file in `logs`
+(this directory is created if it does not already exist)
+with the name of the log file automatically being automatically generated
+using the model, property and switches.
+
