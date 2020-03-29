@@ -141,3 +141,10 @@ with the name of each log file being automatically generated
 using the model, property and switches
 (e.g., `model1.prism.p2.props.jor.omega.0.9.log`).
 
+You can achieve the same thing without creating an `args` file
+using the ``--args-list`` switch:
+
+```bash
+prism-auto . --args-list '-gs,-jac,-jor -omega 0.9' --log logs
+```
+
