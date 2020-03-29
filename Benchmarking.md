@@ -110,7 +110,7 @@ model2.prism -const N=3
 ```
 
 Note that the models listed in this file can be a subset of the ones in the directory,
-and this overrides the default behaviour or using all models.
+and this overrides the default behaviour of using all models.
 
 Lines in `.args` or `models` files starting with `#` are ignored by `prism-auto`.
 This can be used either to add comments to the files,
