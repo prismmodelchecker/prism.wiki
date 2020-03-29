@@ -7,6 +7,7 @@ Typically, each call to PRISM requires a model file and a properties file contai
 `prism-auto` runs in one of two modes. The first (the default) is for _benchmarking_, which usually runs multiple properties against multiple models.
 The second is for _regression testing_ and usually checks one or more models, each with an associated properties file -
 for example, a model `model.prism` and properties file `model.prism.props`. The latter is enabled using the switches `-m` (or `--matching`), to find matching model/properties files, and `-t` (or `--test`), which performs regression testing. See the section [Regression Testing](Regression-Testing) for details.
+Here, we describe the use of `prism-auto` for benchmarking.
 
 ### Running `prism-auto`
 
