@@ -156,7 +156,7 @@ which organises log files into subdirectories: for the example above,
 the `logs` directory would contain subdirectories `gs`, `jac`, etc.
 This works well with the script for extracting data from logs, described next.
 
-### Collating information with `prism-log-extract`
+### Collating Information with `prism-log-extract`
 
 The [`prism-log-extract`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-log-extract) script extracts and collates information from PRISM log files, such as those generated from an execution of `prism-auto`. Basic usage is just:
 
