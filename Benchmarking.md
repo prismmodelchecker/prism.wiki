@@ -115,6 +115,8 @@ and this overrides the default behaviour of using all models.
 Lines in `.args` or `models` files starting with `#` are ignored by `prism-auto`.
 This can be used either to add comments to the files,
 or to temporarily disable a model/argument.
+If you want to read from a file called something other than `models`,
+use the switch `--models-filename=<file>`.
 
 ### Benchmarking with `prism-auto`
 
