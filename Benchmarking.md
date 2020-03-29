@@ -151,3 +151,34 @@ using the ``--args-list`` switch:
 prism-auto . --args-list '-gs,-jac,-jor -omega 0.9' --log logs
 ```
 
+For commands like these, another useful option is `--log-subdirs`,
+which organises log files into subdirectories: for the example above,
+the `logs` directory would contain subdirectories `gs`, `jac`, etc.
+This works well with the script for extracting data from logs, described next.
+
+### Collating information with `prism-log-extract`
+
+The [`prism-log-extract`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-log-extract) script extracts and collates information from PRISM log files, such as those generated from an execution of `prism-auto`. Basic usage is just:
+
+```bash
+prism-log-extract logs
+```
+
+which will search (recursively) through all the files in the `logs` directory,
+extract all known pieces of information and then display them in a CSV file.
+
+The arguments to `prism-log-extract` can be one or more directories or files.
+For further control over which files are searched, you can for example use:
+
+```bash
+prism-log-extract --non-recursive --extension=log logs/test 
+```
+
+which looks in `logs/test` but does not search recursively, and only considers files matching `*.log`.
+
+Typically, only a subset of the pieces of information ("fields") are required.
+This command just extracts the model filename, its constants and the time for model checking:
+
+```bash
+prism-log-extract --fields=model_file,model_consts,time_check logs
+```
