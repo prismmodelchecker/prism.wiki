@@ -122,7 +122,7 @@ Benchmarking typically involves comparing two or more ways of performing the sam
 `prism-auto`, in conjunction with the script [`prism-log-extract`](https://github.com/prismmodelchecker/prism/blob/master/prism/etc/scripts/prism-log-extract), makes this process easy to automate. Here is a simple example:
 
 ```bash
-prism-auto . --args args -log logs
+prism-auto . --args args --log logs
 ```
 
 where `args` is a file containing the lines:
@@ -138,5 +138,6 @@ three times, using each of the three sets of command-line switches in the `args`
 The output of each run is stored in a separate log file in `logs`
 (this directory is created if it does not already exist)
 with the name of each log file being automatically generated
-using the model, property and switches.
+using the model, property and switches
+(e.g., `model1.prism.p2.props.jor.omega.0.9.log`).
 
