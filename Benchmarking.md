@@ -165,7 +165,7 @@ prism-log-extract logs
 ```
 
 which will search (recursively) through all the files in the `logs` directory,
-extract all known pieces of information and then display them in a CSV file.
+extract all known pieces of information ("fields") and then display them in a CSV file.
 
 The arguments to `prism-log-extract` can be one or more directories or files.
 For further control over which files are searched, you can for example use:
@@ -176,9 +176,16 @@ prism-log-extract --non-recursive --extension=log logs/test
 
 which looks in `logs/test` but does not search recursively, and only considers files matching `*.log`.
 
-Typically, only a subset of the pieces of information ("fields") are required.
+Typically, only a subset of the fields are required.
 This command just extracts the model filename, its constants and the time for model checking:
 
 ```bash
 prism-log-extract --fields=model_file,model_consts,time_check logs
 ```
+
+For a full list of the fields that are available, use `prism-log-extract --show-fields`.
+There are also several "meta-fields" available, which expand to multiple fields,
+e.g., `model` is both the filename and constants for the model and
+`benchmark` is the filenames and constants for both model and property.
+
+
