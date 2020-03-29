@@ -165,7 +165,8 @@ prism-log-extract logs
 ```
 
 which will search (recursively) through all the files in the `logs` directory,
-extract all known pieces of information ("fields") and then display them in a CSV file.
+extract all known pieces of information ("fields") from the files
+and then display them in a CSV file, one row per file.
 
 The arguments to `prism-log-extract` can be one or more directories or files.
 For further control over which files are searched, you can for example use:
@@ -188,4 +189,26 @@ There are also several "meta-fields" available, which expand to multiple fields,
 e.g., `model` is both the filename and constants for the model and
 `benchmark` is the filenames and constants for both model and property.
 
+`prism-log-extract` can also group together rows of the CSV file
+which have common values for some fields, providing easier comparisons.
+Here is a typical example of `prism-auto` and `prism-log-extract` combined:
+
+```bash
+prism-auto logs --args-list "-pow,-jac,-gs" --log logs --log-subdir
+prism-log-extract logs --groupby=log_dir --groupkey=benchmark --fields=time_check > times.csv
+```
+
+The result will be a CSV file, where each row is for a different benchmark
+(as specified by `--groupkey`) and where the `time_check` field is listed for
+each different value of the `pow`, `jac`, and `gs`, which are the subdirectories
+created by `prism-auto`. So `times.csv` looks ike:
+
+```
+model_file,model_consts,prop_file,prop_consts,pow:time_check,gs:time_check,jac:time_check
+"brp.pm","N=16,MAX=2","p1.pctl","",0.034,0.031,0.032
+"brp.pm","N=16,MAX=2","p2.pctl","",0.025,0.027,0.026
+"brp.pm","N=16,MAX=2","p4.pctl","",0.006,0.006,0.006
+"brp.pm","N=16,MAX=3","p1.pctl","",0.03,0.033,0.03
+...
+```
 
