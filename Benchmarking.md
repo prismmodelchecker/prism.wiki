@@ -247,11 +247,28 @@ prism-auto . --extra -ex
 If it is not, or you want to run a different program, use `--prog` (or `-p`):
 
 ```bash
-prism-auto . -p /home/dave/prism-branch/prism/bin/prism
+prism-auto . --prog /home/dave/prism-branch/prism/bin/prism
 ```
 
 ```bash
-prism-auto . -p prism-games
+prism-auto . --prog prism-games
+```
+
+**`--timeout`:** You can set a timeout delay so that any PRISM invocation taking
+longer than this is cleanly killed, and the next invocation executed.
+This is done using the `--timeout` switch. For example, to timeout after
+30 seconds, 90 minutes or 2 hours:
+
+```bash
+prism-auto . --timeout=30s
+```
+
+```bash
+prism-auto . --timeout=90m
+```
+
+```bash
+prism-auto . --timeout=2h
 ```
 
 **`--build`:** If you want to just build models, and not execute model checking, use the
