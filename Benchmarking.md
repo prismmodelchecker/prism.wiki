@@ -122,7 +122,7 @@ You can also **filter** the set of models that are used with the `filter-models`
 This relies on the provision of model metadata provided in a `models.csv` file,
 as is done for example in the [PRISM benchmark suite](https://www.prismmodelchecker.org/benchmarks/)
 (here is an [example](https://github.com/prismmodelchecker/prism-benchmarks/blob/master/models/dtmcs/egl/models.csv)).
-Currently, the field `states` and `model_type` are available,
+Currently, the fields `states` and `model_type` are available,
 and can be used in a Python-formatted expression, as in these two examples:
 
 ```bash
@@ -132,6 +132,9 @@ prism-auto prism-benchmarks/models/dtmcs --filter-models="states<1000"
 ```bash
 prism-auto prism-benchmarks/models --filter-models="states<10000 and model_type=='CTMC'"
 ```
+
+If the model metadata is in a file other than `models.csv`, use
+`--models-info=<file>` to specify it.
 
 ### Benchmarking with `prism-auto`
 
