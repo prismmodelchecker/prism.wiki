@@ -231,3 +231,26 @@ model_file,model_consts,prop_file,prop_consts,pow:time_check,gs:time_check,jac:t
 ...
 ```
 
+### Other `prism-auto` Options
+
+Here are some other useful options that can be provided to `prism-auto`
+(run `prism-auto --help` for a full list.
+
+You can provide extra command-line switches to be added to all PRISM invocations using
+`--extra` (or `-x`). Separate multiple switches with spaces:
+
+```bash
+prism-auto . --extra -ex
+```
+
+```bash
+prism-auto . --extra "-ex -e 1e-3"
+```bash
+
+If you want to just build models, and not execute model checking, use the
+`--build` (or -b) switch. Here's the command we use to generate logs for the
+model metadata in each directory of the PRISM benchmark suite:
+
+```bash
+find dtmcs ctmcs mdps -type d -exec prism-auto -p prism -n -b {} -l {}/logs \;
+```
