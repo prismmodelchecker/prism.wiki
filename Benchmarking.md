@@ -243,8 +243,15 @@ Here are some other useful options that can be provided to `prism-auto`
 prism-auto . --extra -ex
 ```
 
+**`--prog`:** By default, all invocations just call `prism`. This means `prism` needs to be in your path.
+If it is not, or you want to run a different program, use `--prog` (or `-p`):
+
 ```bash
-prism-auto . --extra "-ex -e 1e-3"
+prism-auto . -p /home/dave/prism-branch/prism/bin/prism
+```
+
+```bash
+prism-auto . -p prism-games
 ```
 
 **`--build`:** If you want to just build models, and not execute model checking, use the
