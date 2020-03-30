@@ -118,6 +118,15 @@ or to temporarily disable a model/argument.
 If you want to read from a file called something other than `models`,
 use the switch `--models-filename=<file>`.
 
+You can also restrict the set of models that are used with the `filter-models` switch.
+This relies on the provision of model metadata provided in a `models.csv` file,
+as in the [PRISM benchmark suite](https://www.prismmodelchecker.org/benchmarks/)
+(here is an [example](https://github.com/prismmodelchecker/prism-benchmarks/blob/master/models/dtmcs/)
+
+```bash
+prism-auto ~/prism/prism-benchmarks/models/dtmcs --filter-modesl='states<1000'
+```
+
 ### Benchmarking with `prism-auto`
 
 Benchmarking typically involves comparing two or more ways of performing the same model checking task.
