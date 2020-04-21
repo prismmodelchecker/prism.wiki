@@ -21,7 +21,7 @@ may be helpful.
 
 * Document changes or new features (on [local copy](http://prismmodelchecker.localhost/manual/))
 * Set version number on [Main/Welcome](http://prismmodelchecker.localhost/manual/Main/Welcome?action=edit) and  [Main/AllOnOnePage](http://prismmodelchecker.localhost/manual/Main/AllOnOnePage?action=edit)
-* Download local copy (`make doc`) and commit/push
+* Download local copy (`make doc`) and commit/push (change `PRISM_MANUAL_WEBSITE` to download from the local copy)
 
 ## Building a source distribution
 
