@@ -82,8 +82,12 @@ ceil(Pmax=? [ F s=2 ]) + 1;
 ```
 
 Notice that you can use rationals (e.g. `1/2` above) if you know the exact result.
-Currently, PRISM just checks the result of double-valued properties to a fixed accuracy
-(relative error of 1e-5).
+Conversely, if the result is only known to fall within some range, an interval can be given:
+
+```
+// RESULT: [0.43162,0.431214]
+Pmax=? [ F "target" ];
+```
 
 If PRISM _should_ generate an error on a particular property, you can specify this as follows:
 
