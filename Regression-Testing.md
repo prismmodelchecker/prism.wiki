@@ -86,8 +86,11 @@ Conversely, if the result is only known to fall within some range, an interval c
 
 ```
 // RESULT: [0.43162,0.431214]
-Pmax=? [ F "target" ];
+Pmax=? [ F s=2 ];
 ```
+If PRISM generates numerical results to a known level of accuracy,
+then this is used when checking the result.
+If not, a default accuracy of 1e-5 (relative error) is used.
 
 If PRISM _should_ generate an error on a particular property, you can specify this as follows:
 
