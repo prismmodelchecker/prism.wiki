@@ -21,8 +21,8 @@ may be helpful.
 
 * Document changes or new features (on [local copy](http://prismmodelchecker.localhost/manual/))
 * Set version number on [Main/Welcome](http://prismmodelchecker.localhost/manual/Main/Welcome?action=edit) and  [Main/AllOnOnePage](http://prismmodelchecker.localhost/manual/Main/AllOnOnePage?action=edit)
-* Download local copy (`make doc`) and commit/push
-(change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local copy, but doing it from the live one seems to work slightly better, even if the new manual goes live slightly too early)
+* Download local copy (`make doc`) and commit/push (`git add ../manual/ && git commit -m 'Update manual.' && git push`).
+NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local copy, but doing it from the live one seems to work slightly better, even if the new manual goes live slightly too early.
 
 ## Building a source distribution
 
