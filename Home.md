@@ -19,6 +19,7 @@ main PRISM [download page](http://www.prismmodelchecker.org/download.php)
 and the source code versions are also available as
 [GitHub releases](https://github.com/prismmodelchecker/prism/releases).
 
+The manual has [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions).
 These scripts for setting up PRISM on a fresh OS/VM are also useful:
 
 * [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu)
