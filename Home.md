@@ -48,7 +48,7 @@ This is done via merging, not rebasing, since some parts of the codebase have di
 
 The [prism-ext](https://github.com/prismmodelchecker/prism-ext) repo
 is used for hosting public snapshots (e.g. for tool competitions)
-or publicly released extensions (e.g. [PRISM-pomdps](https://github.com/prismmodelchecker/prism-ext/tree/pomdps)).
+or publicly released extensions (e.g. [PRISM-pomdps](https://github.com/prismmodelchecker/prism-ext/tree/pomdps), before it was integrated to the [main repo](https://github.com/prismmodelchecker/prism)).
 
 The [CUDD repo](https://github.com/prismmodelchecker/cudd) is used to keep track of the modifications
 we have made to the [CUDD](http://vlsi.colorado.edu/~fabio/CUDD/) (MT)BDD library.
