@@ -4,7 +4,7 @@
 
 Here, we collate information and resources for developers of PRISM, its extensions or code that connects to it.
 
-If you have questions or want to discuss issues relating to PRISM development, please use the [PRISM developers forum](http://groups.google.com/group/prismmodelchecker-dev) on Google Groups first. For anything else, please email [Dave Parker](http://www.cs.bham.ac.uk/~parkerdx/) at d.a.parker@cs.bham.ac.uk.
+If you have questions or want to discuss issues relating to PRISM development, please use the [PRISM developers forum](http://groups.google.com/group/prismmodelchecker-dev) on Google Groups first. For anything else, please email [Dave Parker](https://www.cs.ox.ac.uk/people/david.parker/home.html) at david.parker@cs.ox.ac.uk.
 
 ## Source code
 
