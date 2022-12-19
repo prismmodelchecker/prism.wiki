@@ -1,5 +1,4 @@
-* ### [[Home]](Home)
-* ### [Home](Home)
+* ### [Home](wiki/Home)
 * ### [Setting up Eclipse](Setting-up-Eclipse)
 * ### [Regression Testing](Regression-Testing)
 * ### [Benchmarking](Benchmarking)
