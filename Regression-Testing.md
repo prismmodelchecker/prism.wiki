@@ -19,6 +19,14 @@ During development of a feature branch, it's also common to put some tests in a 
 These are also triggered by `make tests` (or can be triggered in isolation with `make testslocal`).
 These can then be migrated to the main `prism-tests` directory when stable.
 
+There are also some [JUnit](https://junit.org/junit5/) tests in the
+[`prism/unit-tests`](https://github.com/prismmodelchecker/prism/tree/master/prism/unit-tests) subdirectory,
+which can be run as follows:
+
+```bash
+make unittests
+```
+
 ## Test mode
 
 PRISM has some built-in support for testing.
