@@ -54,6 +54,7 @@ either an unzipped source release or a local git checkout.
 From the `prism` directory, where PRISM is usually, compiled, run:
 
 ```
+make clean_all & make
 make release
 ```
 
