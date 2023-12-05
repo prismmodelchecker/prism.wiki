@@ -64,6 +64,7 @@ If building the release on a clean VM, there are install scripts to ease the pro
 
 ```
 wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu
+# (or wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu)
 bash prism-install-ubuntu
 cd prism/prism && make release
 ```
