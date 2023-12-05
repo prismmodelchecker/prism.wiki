@@ -60,13 +60,20 @@ make release
 
 This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.5-osx64.tar.gz`.
 
-If building the release on a clean VM, there are install scripts to ease the process, e.g.:
+If building the release on a clean VM, there are install scripts to ease the process, e.g. (for PRISM):
 
 ```
 wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu
-# (or wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu)
 bash prism-install-ubuntu
 cd prism/prism && make release
+```
+
+or (for PRISM-games):
+
+```
+wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu
+bash prism-install-ubuntu
+cd prism-games/prism && make PPL_DIR=/usr/local/lib release
 ```
 
 By default, the version number (4.5 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
