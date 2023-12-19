@@ -15,8 +15,8 @@ The source code for PRISM and PRISM-games can be found at:
 * https://github.com/prismmodelchecker/prism
 * https://github.com/prismmodelchecker/prism-games
 
-If you plan to extend/adapt it, create a fork from that repo.
-This is the most up-to-date version of the code.
+These are the most up-to-date version of the code.
+If you plan to extend/adapt them, create a fork from that repo.
 Public releases (both binaries and source) are published on the
 main PRISM [download page](http://www.prismmodelchecker.org/download.php)
 and the source code versions are also available as
