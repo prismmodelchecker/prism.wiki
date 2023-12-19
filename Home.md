@@ -24,7 +24,9 @@ and also on the GitHub
 [PRISM releases](https://github.com/prismmodelchecker/prism/releases)
 and [PRISM-games releases](https://github.com/prismmodelchecker/prism-games/releases) pages.
 
-The manual has [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions).
+The manual has [PRISM installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions)
+and there are some [extra PRISM-games installation instructions](http://www.prismmodelchecker.org/games/installation.php)
+
 These scripts for setting up PRISM on a fresh OS/VM are also useful:
 
 * [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu)
