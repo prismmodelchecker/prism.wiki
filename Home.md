@@ -43,7 +43,7 @@ The latest code from the main PRISM repo is merged into this periodically.
 
 ## Branches and merging
 
-For the [main repo](https://github.com/prismmodelchecker/prism),
+For the [main PRISM repo](https://github.com/prismmodelchecker/prism),
 we use a linear git history, rebasing rather than merging when
 feature branches are incorporated. There is no specific policy
 for retaining/updating the timestamps of the original commits.
