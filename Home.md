@@ -21,7 +21,7 @@ Public releases (both binaries and source) are published on the
 [PRISM download](http://www.prismmodelchecker.org/download.php)
 and [PRISM-games download](http://www.prismmodelchecker.org/games/download.php) pages,
 and also on the GitHub
-[PRISM releases](https://github.com/prismmodelchecker/prism/releases).
+[PRISM releases](https://github.com/prismmodelchecker/prism/releases)
 and [PRISM-games releases](https://github.com/prismmodelchecker/prism-games/releases) pages.
 
 The manual has [installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions).
