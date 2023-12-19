@@ -1,16 +1,19 @@
 # PRISM Developer Resources
 
-[PRISM](http://www.prismmodelchecker.org) is open-source software and we encourage developers to adapt and extend it.
+[PRISM](http://www.prismmodelchecker.org)
+and [PRISM-games](http://www.prismmodelchecker.org/games)
+are open-source software and we encourage developers to adapt and extend them.
 
-Here, we collate information and resources for developers of PRISM, its extensions or code that connects to it.
+Here, we collate information and resources for developers of these tools, or of code that extends/connects to them.
 
-If you have questions or want to discuss issues relating to PRISM development, please use the [PRISM developers forum](http://groups.google.com/group/prismmodelchecker-dev) on Google Groups first. For anything else, please email [Dave Parker](https://www.cs.ox.ac.uk/people/david.parker/home.html) at david.parker@cs.ox.ac.uk.
+If you have questions or want to discuss issues relating to PRISM/PRISM-games development, please use the [PRISM developers forum](http://groups.google.com/group/prismmodelchecker-dev) on Google Groups first. For anything else, please email [Dave Parker](https://www.cs.ox.ac.uk/people/david.parker/home.html) at david.parker@cs.ox.ac.uk.
 
 ## Source code
 
-The source code for PRISM is here:
+The source code for PRISM and PRISM-games can be found at:
 
 * https://github.com/prismmodelchecker/prism
+* https://github.com/prismmodelchecker/prism-games
 
 If you plan to extend/adapt it, create a fork from that repo.
 This is the most up-to-date version of the code.
