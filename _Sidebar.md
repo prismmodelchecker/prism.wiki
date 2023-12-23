@@ -1,4 +1,4 @@
-* ### [Home](/)
+* ### [Home](https://github.com/prismmodelchecker/prism/wiki/)
 * ### [Setting up Eclipse](Setting-up-Eclipse)
 * ### [Regression Testing](Regression-Testing)
 * ### [Benchmarking](Benchmarking)
