@@ -31,8 +31,8 @@ These scripts for setting up PRISM on a fresh OS/VM are also useful:
 
 * [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu)
 (and for PRISM-games: [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu))
-* [`prism-install-rhel`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-rhel)
-(and for PRISM-games: [`prism-install-rhel`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-rhel))
+* [`prism-install-fedora`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-fedora)
+(and for PRISM-games: [`prism-install-fedora`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-fedora))
 
 The [prism-api](https://github.com/prismmodelchecker/prism-api) repo
 contains examples of how to connect to PRISM programmatically:
