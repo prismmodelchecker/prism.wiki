@@ -111,6 +111,6 @@ make release ARCH=
 * Push source/binary release files to the web site
 * Update download page
 * Upload new version of online manual (unison)
-* Create a [new GitHub release](https://github.com/prismmodelchecker/prism/releases/new) ("Tag version" is e.g. `v4.4`; no need for "Release title" or description)
+* Create a [new GitHub release](https://github.com/prismmodelchecker/prism/releases/new) ("Tag version" is e.g. `v4.8`; no need for "Release title" or description)
 * Set version number suffix in `prism/Version.java` back to `dev`
 
