@@ -27,13 +27,13 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 ## Building a source distribution
 
 A source distribution is built from a local git checkout.
-From the `prism` directory, where PRISM is usually, compiled, run:
+From the `prism` directory, where PRISM is usually compiled, run:
 
 ```
 make release_source
 ```
 
-This assembles all the files needed into, for example, `release/prism-4.5-src.tar.gz`. This is done by taking an archive of the local `master` branch on `git`. You can change the branch if you wish, e.g.:
+This assembles all the files needed into, for example, `release/prism-4.8-src.tar.gz`. This is done by taking an archive of the local `master` branch on `git`. You can change the branch if you wish, e.g.:
 
 ```
 make release_source BRANCH=HEAD
@@ -43,13 +43,13 @@ make release_source BRANCH=newfeature
 By default, the version number (4.5 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
 
 ```
-make release_source VERSION=4.4.1
+make release_source VERSION=4.8.1
 make release_source BRANCH=newfeature VERSION=newfeature
 ```
 
 ## Building a binary distribution
 
-A source distribution is built from a local copy of the source,
+A binary distribution is built from a local copy of the source,
 either an unzipped source release or a local git checkout.
 From the `prism` directory, where PRISM is usually, compiled, run:
 
@@ -58,21 +58,39 @@ make clean_all & make
 make release
 ```
 
-This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.5-osx64.tar.gz`.
+This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.8-mac64-arm.tar.gz`.
 
-If building the release on a clean VM, there are install scripts to ease the process, e.g. (for PRISM):
+If building the release on a clean VM, the `prism-install-*` scripts install everything that is needed and compile the master branch.
 
+So, for PRISM:
 ```
+# On (Unbuntu) Linux:
+
 wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu
 bash prism-install-ubuntu
+
+# On Windows:
+
+# In a Command Prompt:
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat"
+cmd /K prism-install-windows.bat
+# Then in Cygwin:
+wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin
+bash prism-install-cygwin
+```
+and then:
+```
 cd prism/prism && make release
 ```
 
-or (for PRISM-games):
-
+Or for PRISM-games:
 ```
+# On (Unbuntu) Linux:
 wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu
 bash prism-install-ubuntu
+```
+and then:
+```
 cd prism-games/prism && make PPL_DIR=/usr/local/lib release
 ```
 
