@@ -24,8 +24,22 @@ and also on the GitHub
 [PRISM releases](https://github.com/prismmodelchecker/prism/releases)
 and [PRISM-games releases](https://github.com/prismmodelchecker/prism-games/releases) pages.
 
+The [prism-api](https://github.com/prismmodelchecker/prism-api) repo
+contains examples of how to connect to PRISM programmatically:
+
+* https://github.com/prismmodelchecker/prism-api
+
+## Compilation
+
 The manual has [PRISM installation instructions](http://www.prismmodelchecker.org/manual/InstallingPRISM/Instructions)
-and there are some [extra PRISM-games installation instructions](http://www.prismmodelchecker.org/games/installation.php)
+and there are some [extra PRISM-games installation instructions](http://www.prismmodelchecker.org/games/installation.php).
+
+In short, you need GNU make, a C/C++ compiler (e.g. gcc/g++) and a Java Development Kit (version 9 or above).
+And, from within the downloaded PRISM distribution, compilation should just require:
+
+```
+cd prism && make
+```
 
 These scripts for setting up PRISM on a fresh OS/VM are also useful:
 
@@ -35,13 +49,6 @@ These scripts for setting up PRISM on a fresh OS/VM are also useful:
 (and for PRISM-games: [`prism-install-fedora`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-fedora))
 * [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin)
 (and for PRISM-games: [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin))
-
-The [prism-api](https://github.com/prismmodelchecker/prism-api) repo
-contains examples of how to connect to PRISM programmatically:
-
-* https://github.com/prismmodelchecker/prism-api
-
-The latest code from the main PRISM repo is merged into this periodically.
 
 ## Branches and merging
 
