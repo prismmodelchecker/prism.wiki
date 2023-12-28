@@ -41,7 +41,7 @@ And, from within the downloaded PRISM distribution, compilation should just requ
 cd prism && make
 ```
 
-These scripts for setting up PRISM on a fresh OS/VM are also useful:
+These scripts install required packages and compile PRISM on a fresh install/VM for various OSs:
 
 * [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu)
 (and for PRISM-games: [`prism-install-ubuntu`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu))
@@ -49,6 +49,20 @@ These scripts for setting up PRISM on a fresh OS/VM are also useful:
 (and for PRISM-games: [`prism-install-fedora`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-fedora))
 * [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin)
 (and for PRISM-games: [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin))
+
+## Dependencies
+
+PRISM uses various libraries, but aims for the install to have minimal pre-requisites
+so these libraries are generally built from source at compile time or are
+included in binary form for various OSs.
+
+* **CUDD**: PRISM needs (a customised version of) the [CUDD](http://vlsi.colorado.edu/~fabio/CUDD/) library for BDDs and MTBDD.
+This is in `../cudd` and is compiled by the main build process.
+The [CUDD repo](https://github.com/prismmodelchecker/cudd) is used to keep track of modifications made.
+
+* **Java libraries**: PRISM uses various Java libraries, which are included, pre-compiled, as JAR files in the `lib` directory.
+See [lib/README.md](https://github.com/prismmodelchecker/prism/blob/master/prism/lib/README.md) for a list of libraries and versions
+and [this page](https://www.prismmodelchecker.org/other-downloads.php) for further details and links.
 
 ## Branches and merging
 
@@ -64,9 +78,6 @@ This is done via merging, not rebasing, since some parts of the codebase have di
 The [prism-ext](https://github.com/prismmodelchecker/prism-ext) repo
 is used for hosting public snapshots (e.g. for tool competitions)
 or publicly released extensions (e.g. [PRISM-pomdps](https://github.com/prismmodelchecker/prism-ext/tree/pomdps), before it was integrated to the [main repo](https://github.com/prismmodelchecker/prism)).
-
-The [CUDD repo](https://github.com/prismmodelchecker/cudd) is used to keep track of the modifications
-we have made to the [CUDD](http://vlsi.colorado.edu/~fabio/CUDD/) (MT)BDD library.
 
 ## Parsers
 
