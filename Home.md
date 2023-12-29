@@ -66,7 +66,7 @@ and [this page](https://www.prismmodelchecker.org/other-downloads.php) for furth
 
 Several external libraries are contained in the `ext` directory, which are either compiled from source
 or provided as pre-compiled binaries, and are copied to `lib` at compile time.
-See [lib/README.md](https://github.com/prismmodelchecker/prism/blob/master/prism/ext/README.md) 
+See [ext/README.md](https://github.com/prismmodelchecker/prism/blob/master/prism/ext/README.md) 
 or [this page](https://www.prismmodelchecker.org/other-downloads.php) for version info.
 
 * **lp_solve**: PRISM includes a modified version of [lp_solve](https://lpsolve.sourceforge.net/5.5/) and the lp_solve Java wrapper.
