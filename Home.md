@@ -73,7 +73,8 @@ or [this page](https://www.prismmodelchecker.org/other-downloads.php) for versio
 Modifications can be found in the main Git repo:
 [lp_solve_5.5](https://github.com/prismmodelchecker/prism/tree/master/prism/ext/lpsolve55/src/lp_solve_5.5) and
 [lp_solve_5.5_java](https://github.com/prismmodelchecker/prism/tree/master/prism/ext/lp_solve_5.5_java).
-These are compiled by PRISM, called from the main Makefile.
+These are compiled by PRISM, called from the main Makefile,
+except for Windows where pre-compiled binaries are included.
 
 * **Z3**: PRISM-games includes the <a href="https://github.com/Z3Prover/z3">Z3</a> solver by Microsoft Research,
 and its Java interface, in the form of pre-compiled binary files.
