@@ -77,20 +77,28 @@ cmd /K prism-install-windows.bat
 # Then in Cygwin:
 wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin
 bash prism-install-cygwin
-```
-and then:
-```
+
+# And then (all OSs):
 cd prism/prism && make release
 ```
 
 Or for PRISM-games:
 ```
 # On (Unbuntu) Linux:
+
 wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu
 bash prism-install-ubuntu
-```
-and then:
-```
+
+# On Windows:
+
+# In a Command Prompt:
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat"
+cmd /K prism-install-windows.bat
+# Then in Cygwin:
+wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin
+bash prism-install-cygwin
+
+# And then (all OSs):
 cd prism-games/prism && make PPL_DIR=/usr/local/lib release
 ```
 
