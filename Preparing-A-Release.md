@@ -59,7 +59,7 @@ make release
 
 This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.8-mac64-arm.tar.gz`.
 
-If building the release on a clean VM, the `prism-install-*` scripts install everything that is needed and (optionally) compile the master branch.
+If building the release on a clean VM, the `prism-install-*` scripts in [`etc/scripts`](https://github.com/prismmodelchecker/prism/tree/master/prism/etc/scripts) install everything that is needed and (optionally) compile the master branch.
 
 So, for PRISM:
 ```
