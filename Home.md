@@ -76,8 +76,12 @@ Modifications can be found in the main Git repo:
 These are compiled by PRISM, called from the main Makefile,
 except for Windows where pre-compiled binaries are included.
 
-* **Z3**: PRISM-games includes the <a href="https://github.com/Z3Prover/z3">Z3</a> solver by Microsoft Research,
+* **Z3**: PRISM-games includes the [Z3](https://github.com/Z3Prover/z3) solver by Microsoft Research,
 and its Java interface, in the form of pre-compiled binary files.
+
+* **Yices 2**: PRISM-games includes the [Yices 2](https://yices.csl.sri.com/) SMT solver and its [Java interface](https://github.com/SRI-CSL/yices2_java_bindings), in the form of pre-compiled binary files (we statically include [GMP](https://gmplib.org/)). Notes on compilation are in [`ext/yices/README.md`](https://github.com/prismmodelchecker/prism-games/tree/master/prism/ext/yices/README.md).
+
+* **PPL**: PRISM-games includes the [Parma Polyhedron Library](https://www.bugseng.com/parma-polyhedra-library) (PPL) including its Java interface, in the form of pre-compiled binary files (we statically include [GMP](https://gmplib.org/)). Notes on compilation are in [`ext/ppl/README.md`](https://github.com/prismmodelchecker/prism-games/tree/master/prism/ext/ppl/README.md), and a version modified for easier building is in the [PPL repo](https://github.com/prismmodelchecker/ppl).
 
 ## Branches and merging
 
