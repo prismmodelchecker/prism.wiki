@@ -78,14 +78,14 @@ bash prism-install-cygwin
 
 # And then (all OSs):
 cd prism/prism && make release
+etc/tests/run.sh
 ```
 
 Or for PRISM-games:
 ```
 # On (Unbuntu) Linux:
 
-wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu
-bash prism-install-ubuntu
+/bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu) --nobuild
 
 # On Windows:
 
@@ -97,7 +97,8 @@ wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/pris
 bash prism-install-cygwin
 
 # And then (all OSs):
-cd prism-games/prism && make PPL_DIR=/usr/local/lib release
+cd prism-games/prism && make release
+etc/tests/run.sh
 ```
 
 By default, the version number (4.8 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
