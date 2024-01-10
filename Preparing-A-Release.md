@@ -74,7 +74,7 @@ On (Unbuntu) Linux:
 
 On Windows (in a Command Prompt and Cygwin shell respectively:
 ```
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "& { wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat; .\prism-install-windows.bat; "%HOMEDRIVE%\cygwin64\bin\mintty.exe" - }"
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat" && cmd /K .\prism-install-windows.bat
 ```
 ```
 /bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin) --nobuild
@@ -94,7 +94,7 @@ On (Unbuntu) Linux:
 
 On Windows (in a Command Prompt and Cygwin shell respectively:
 ```
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "& { wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat; .\prism-install-windows.bat; "%HOMEDRIVE%\cygwin64\bin\mintty.exe" - }"
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat" && cmd /K .\prism-install-windows.bat
 ```
 ```
 /bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin) --nobuild
