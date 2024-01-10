@@ -57,49 +57,55 @@ From the `prism` directory, where PRISM is usually, compiled, run:
 make release
 ```
 
-This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.8-mac64-arm.tar.gz`.
+This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.8-mac64-arm.tar.gz`. It's advisable to also run at least a few tests to make sure that the compiled code works properly:
+
+```
+etc/tests/run.sh
+```
 
 If building the release on a clean VM, the `prism-install-*` scripts in [`etc/scripts`](https://github.com/prismmodelchecker/prism/tree/master/prism/etc/scripts) install everything that is needed and (optionally) compile the master branch.
 
-So, for PRISM:
-```
-# On (Unbuntu) Linux:
+**PRISM**
 
+On (Unbuntu) Linux:
+```
 /bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu) --nobuild
-
-# On Windows:
-
-# In a Command Prompt:
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat"
-cmd /K prism-install-windows.bat
-# Then in Cygwin:
-wget https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin
-bash prism-install-cygwin
-
-# And then (all OSs):
-cd prism/prism && make release
-etc/tests/run.sh
 ```
 
-Or for PRISM-games:
+On Windows (in a Command Prompt and Cygwin shell respectively:
 ```
-# On (Unbuntu) Linux:
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "& { wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat; .\prism-install-windows.bat; "%HOMEDRIVE%\cygwin64\bin\mintty.exe" - }"
+```
+```
+/bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin) --nobuild
+```
 
+And then (all OSs):
+```
+cd prism/prism && make release && etc/tests/run.sh
+```
+
+**PRISM-games**
+
+On (Unbuntu) Linux:
+```
 /bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-ubuntu) --nobuild
-
-# On Windows:
-
-# In a Command Prompt:
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat"
-cmd /K prism-install-windows.bat
-# Then in Cygwin:
-wget https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin
-bash prism-install-cygwin
-
-# And then (all OSs):
-cd prism-games/prism && make release
-etc/tests/run.sh
 ```
+
+On Windows (in a Command Prompt and Cygwin shell respectively:
+```
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "& { wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat; .\prism-install-windows.bat; "%HOMEDRIVE%\cygwin64\bin\mintty.exe" - }"
+```
+```
+/bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin) --nobuild
+```
+
+And then (all OSs):
+```
+cd prism-games/prism && make release && etc/tests/run.sh
+```
+
+**Customisations**
 
 By default, the version number (4.8 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
 
@@ -107,7 +113,7 @@ By default, the version number (4.8 above) is automatically extracted from [`pri
 make release VERSION=4.8.1
 ```
 
-The platform name (`osx64` above) is derived automatically from the current build. If you were building, for example, a 32-bit release from a 64-bit OS, you might use:
+The platform name (`arm` above) is derived automatically from the current build. If you were building, for example, a 32-bit release from a 64-bit OS, you might use:
 
 ```
 make release ARCH=
