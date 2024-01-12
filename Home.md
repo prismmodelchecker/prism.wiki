@@ -50,6 +50,18 @@ These scripts install required packages and compile PRISM on a fresh install/VM 
 * [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin)
 (and for PRISM-games: [`prism-install-windows.bat`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-windows.bat)/[`prism-install-cygwin`](https://raw.githubusercontent.com/prismmodelchecker/prism-games/master/prism/etc/scripts/prism-install-cygwin))
 
+Useful one-liners for clean installs. Linux (Unbuntu):
+```
+/bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-ubuntu) --nobuild
+```
+Windows (in a Command Prompt and Cygwin shell respectively:
+```
+"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -Command "wget -Uri https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-windows.bat -Outfile prism-install-windows.bat" && cmd /K .\prism-install-windows.bat
+```
+```
+/bin/bash <(curl -fsSL https://raw.githubusercontent.com/prismmodelchecker/prism/master/prism/etc/scripts/prism-install-cygwin) --nobuild
+```
+
 ## Dependencies
 
 PRISM uses various libraries, but aims for the install to have minimal pre-requisites
