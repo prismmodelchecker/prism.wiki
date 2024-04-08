@@ -138,6 +138,13 @@ or:
 Pmax=? [ F s=2 ];
 ```
 
+Or, you can write the expected result as a PRISM expression in terms of the consrant:
+
+```
+// RESULT: p/(4-2*p)
+P=? [ F s=2 ];
+```
+
 ## Regression test suite
 
 The [regression test suite](https://github.com/prismmodelchecker/prism/tree/master/prism-tests),
