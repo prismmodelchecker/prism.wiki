@@ -7,7 +7,7 @@ You can trigger a full run of the regression test suite by running:
 make tests
 ```
 
-This is used for continuous integration on [GithHub](https://github.com/prismmodelchecker/prism),
+This is used for [GitHub continuous integration](https://github.com/prismmodelchecker/prism/actions/workflows/make-tests.yml),
 for example to automatically check commits and PRs.
 If you are submitting a PR, you should typically include a new test (or tests) in `prism-tests`, as appropriate.
 There is a specific [`bugfixes`](https://github.com/prismmodelchecker/prism/tree/master/prism-tests/bugfixes) subdirectory for PRs that fix bugs.
