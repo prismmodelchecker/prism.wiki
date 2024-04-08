@@ -138,7 +138,7 @@ or:
 Pmax=? [ F s=2 ];
 ```
 
-Or, you can write the expected result as a PRISM expression in terms of the consrant:
+Or, you can write the expected result as a PRISM expression in terms of the constant:
 
 ```
 // RESULT: p/(4-2*p)
