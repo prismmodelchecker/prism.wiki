@@ -1,4 +1,4 @@
-It should be relatively straightforward to set up [Eclipse](https://www.eclipse.org/downloads/) to work with the PRISM code base (much of the development of PRISM is done within Eclipse). Proceed as follows:
+It should be relatively straightforward to set up [Eclipse](https://www.eclipse.org/downloads/) to work with the PRISM code base. Proceed as follows:
 
 ## Compiling the code
 
