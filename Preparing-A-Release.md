@@ -114,10 +114,11 @@ By default, the version number (4.8 above) is automatically extracted from [`pri
 make release VERSION=4.8.1
 ```
 
-The platform name (`arm` above) is derived automatically from the current build. If you were building, for example, a 32-bit release from a 64-bit OS, you might use:
+The platform name (`arm` above) is derived automatically from the current build, but can be changed.
+For example, to cross-compile for (older) Intel macOS on a (newer) Arm-based Mac, use:
 
 ```
-make release ARCH=
+make release ARCH=x86_64
 ```
 
 ## Publishing a Release
