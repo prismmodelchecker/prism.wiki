@@ -109,7 +109,7 @@ And then (all OSs):
 export VERSION=X.X
 wget https://www.prismmodelchecker.org/dl/prism-games-$VERSION-src.tar.gz
 tar xfz prism-games-$VERSION-src.tar.gz
-cd prism-games-$VERSION/prism && make release && etc/tests/run.sh
+cd prism-games-$VERSION-src/prism && make release && etc/tests/run.sh
 ```
 
 **Customisations**
