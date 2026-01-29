@@ -83,7 +83,10 @@ On Windows (in a Command Prompt and Cygwin shell respectively:
 
 And then (all OSs):
 ```
-cd prism/prism && make release && etc/tests/run.sh
+export VERSION=X.X
+wget https://www.prismmodelchecker.org/dl/prism-$VERSION-src.tar.gz
+tar xfz prism-$VERSION-src.tar.gz
+cd prism-$VERSION-src/prism && make release && etc/tests/run.sh
 ```
 
 **PRISM-games**
@@ -103,7 +106,10 @@ On Windows (in a Command Prompt and Cygwin shell respectively:
 
 And then (all OSs):
 ```
-cd prism-games/prism && make release && etc/tests/run.sh
+export VERSION=X.X
+wget https://www.prismmodelchecker.org/dl/prism-games-$VERSION-src.tar.gz
+tar xfz prism-games-$VERSION-src.tar.gz
+cd prism-games-$VERSION/prism && make release && etc/tests/run.sh
 ```
 
 **Customisations**
