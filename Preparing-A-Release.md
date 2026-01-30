@@ -10,7 +10,7 @@ may be helpful.
 
 **1. Final checks/changes to code**
 
-* Get latest version: `git pull`
+* Either `git pull` (get latest version) or `git push` (trigger CI testing of unpushed code)
 * Make sure all commits are documented in `CHANGELOG.txt`
 * Add version number and release date to `CHANGELOG.txt`
 * Make sure `prism -help` is up-to-date with all commits
