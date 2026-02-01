@@ -72,7 +72,9 @@ fi
 
 ---
 
-## Building a source distribution
+## Old notes on manual distribution building
+
+**Building a source distribution**
 
 A source distribution is built from a local git checkout.
 From the `prism` directory, where PRISM is usually compiled, run:
@@ -81,21 +83,21 @@ From the `prism` directory, where PRISM is usually compiled, run:
 make release_source
 ```
 
-This assembles all the files needed into, for example, `release/prism-4.8-src.tar.gz`. This is done by taking an archive of the local `master` branch on `git`. You can change the branch if you wish, e.g.:
+This assembles all the files needed into, for example, `release/prism-4.10-src.tar.gz`. This is done by taking an archive of the local `master` branch on `git`. You can change the branch if you wish, e.g.:
 
 ```
 make release_source BRANCH=HEAD
 make release_source BRANCH=newfeature
 ```
 
-By default, the version number (4.8 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
+By default, the version number (4.10 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
 
 ```
-make release_source VERSION=4.8.1
-make release_source BRANCH=newfeature VERSION=newfeature
+make release_source VERSION=4.10.1
+make release_source BRANCH=newfeature VERSION=4.10.newfeature
 ```
 
-## Building a binary distribution
+**Building a binary distribution**
 
 A binary distribution is built from a local copy of the source,
 either an unzipped source release or a local git checkout.
@@ -105,15 +107,15 @@ From the `prism` directory, where PRISM is usually, compiled, run:
 make release
 ```
 
-This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.8-mac64-arm.tar.gz`. It's advisable to also run at least a few tests to make sure that the compiled code works properly:
+This makes sure that PRISM is compiled afresh, builds `prism.jar` containing all the Java class files, and assembles all the files needed into, for example, `release/prism-4.10-mac64-arm.tar.gz`. It's advisable to also run at least a few tests to make sure that the compiled code works properly:
 
 ```
 etc/tests/run.sh
 ```
 
-If building the release on a clean VM, the `prism-install-*` scripts in [`etc/scripts`](https://github.com/prismmodelchecker/prism/tree/master/prism/etc/scripts) install everything that is needed and (optionally) compile the master branch.
+If building the release on a clean VM, the `prism-install-*` scripts in [`etc/scripts`](https://github.com/prismmodelchecker/prism/tree/master/prism/etc/scripts) install everything that is needed and (optionally) compile the master branch:
 
-**PRISM**
+**Building a binary distribution (PRISM)**
 
 On (Unbuntu) Linux:
 ```
@@ -136,7 +138,7 @@ tar xfz prism-$VERSION-src.tar.gz
 cd prism-$VERSION-src/prism && make release && etc/tests/run.sh
 ```
 
-**PRISM-games**
+**Building a binary distribution (PRISM-games)**
 
 On (Unbuntu) Linux:
 ```
@@ -159,7 +161,7 @@ tar xfz prism-games-$VERSION-src.tar.gz
 cd prism-games-$VERSION-src/prism && make release && etc/tests/run.sh
 ```
 
-**Customisations**
+**Building a binary distribution (customisations)**
 
 By default, the version number (4.8 above) is automatically extracted from [`prism/Version.java`](https://github.com/prismmodelchecker/prism/blob/master/prism/src/prism/Version.java), but can be overridden if required:
 
@@ -167,7 +169,7 @@ By default, the version number (4.8 above) is automatically extracted from [`pri
 make release VERSION=4.8.1
 ```
 
-The platform name (`arm` above) is derived automatically from the current build, but can be changed.
+The platform name is derived automatically from the current build, but can be changed.
 For example, to cross-compile for (older) Intel macOS on a (newer) Arm-based Mac, use:
 
 ```
