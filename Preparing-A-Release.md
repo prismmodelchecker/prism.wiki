@@ -65,6 +65,42 @@ fi
 ```
 * Update `download.php` page
 
+## Optional extra testing of GitHub-built files
+
+* Source distribution (Mac/Linux):
+```
+TOOL=prism-games
+VERSION=3.2.2
+wget https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${TOOL}-${VERSION}-src.tar.gz
+tar xfz ${TOOL}-${VERSION}-src.tar.gz
+cd ${TOOL}-${VERSION}-src/prism
+make && make tests
+```
+* Mac binary (local):
+```
+TOOL=prism-games
+VERSION=3.2.2
+DISTR=mac64-arm
+wget https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${TOOL}-${VERSION}-${DISTR}.tar.gz
+tar xfz ${TOOL}-${VERSION}-${DISTR}.tar.gz
+cd ${TOOL}-${VERSION}-${DISTR}
+./install.sh
+xattr -d com.apple.quarantine lib/*lib
+etc/tests/run.sh
+```
+* Linux binary (clean VM):
+```
+TOOL=prism-games
+VERSION=3.2.2
+DISTR=linux64-x6
+sudo apt -y install default-jdk
+wget https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${TOOL}-${VERSION}-${DISTR}.tar.gz
+tar xfz ${TOOL}-${VERSION}-${DISTR}.tar.gz
+cd ${TOOL}-${VERSION}-${DISTR}
+./install.sh
+etc/tests/run.sh
+```
+
 ## Post release
 
 * Set version number suffix in `prism/Version.java` back to `dev`
