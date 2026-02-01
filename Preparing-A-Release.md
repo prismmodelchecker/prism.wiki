@@ -93,7 +93,7 @@ etc/tests/run.sh
 TOOL=prism-games
 VERSION=3.2.2
 DISTR=linux64-x86
-sudo apt -y install default-jdk
+sudo apt-get -y update && sudo apt -y install default-jdk
 wget https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${TOOL}-${VERSION}-${DISTR}.tar.gz
 tar xfz ${TOOL}-${VERSION}-${DISTR}.tar.gz
 cd ${TOOL}-${VERSION}-${DISTR}
