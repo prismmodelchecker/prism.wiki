@@ -1,21 +1,17 @@
 These notes are primarily intended for reference by the PRISM development team
 when building and distributing public releases.
-But, if you are developing your own extension of PRISM and want to package
-up releases of it, then the sections 
-[Building a source distribution](#Building-a-source-distribution)
-and [Building a binary distribution](#Building-a-binary-distribution)
-may be helpful.
+
 
 ## Preliminary steps for public releases
 
 **1. Final checks/changes to code**
 
-* Either `git pull` (get latest version) or `git push` (trigger CI testing of unpushed code)
+* Make sure all local changes are `git push`ed and that GitHub CI passed
 * Make sure all commits are documented in `CHANGELOG.txt`
-* Add version number and release date to `CHANGELOG.txt`
 * Make sure `prism -help` is up-to-date with all commits
+* Add version number and release date to `CHANGELOG.txt`
 * Set new version number in `prism/Version.java`
-* Commit/push
+* `git commit -a -m 'Version info.' && git push`
 
 **2. Update manual**
 
@@ -24,6 +20,57 @@ may be helpful.
 * Upload manual from local copy
 * Download local copy (`make doc`) and commit/push (`git add ../manual/ && git commit -m 'Update manual.' && git push`).
 NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local copy, but doing it from the live one seems to work slightly better, even if the new manual goes live slightly too early.
+
+## Publishing a public release
+
+**1. Create GitHub release**
+
+* Create new release for [PRISM](https://github.com/prismmodelchecker/prism/releases/new) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/releases/new)
+* Set (new) "Tag version" to e.g. `v4.10`; no need for "Release title"
+* Paste bulleted list from `CHANGELOG.txt` into description field
+
+**2. Build source/binary files and attach as assets**
+
+* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism/actions)
+* Select "Build/publish release binaries (Linux, Mac)"
+* Choose "Run workflow" with "Target tag" set to e.g. `v4.10` and "Upload..." ticked
+* Same for "Build/publish release binaries (Windows)"
+* Check files added to release successfully
+
+**3. Update source/binary + web files on web site**
+
+* In both local and remote `prism-www/dl` directory, set, e.g.:
+```
+TOOL=prism-games
+VERSION=3.2.2
+```
+* Then:
+```
+if [[ -n "$TOOL" && -n "$VERSION" ]]; then
+	DISTRS=("src" "linux64-x86" "linux64-arm" "mac64-x86" "mac64-arm" "win64-x86")
+	for DISTR in "${DISTRS[@]}"; do
+		if [[ "$DISTR" == win* ]]; then
+			DISTR_FILE="${TOOL}-${VERSION}-${DISTR}-installer.exe"
+			DISTR_PERM=755
+		else
+			DISTR_FILE="${TOOL}-${VERSION}-${DISTR}.tar.gz"
+			DISTR_PERM=644
+		fi
+		wget -O "${DISTR_FILE}" "https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${DISTR_FILE}"
+		chmod ${DISTR_PERM} "${DISTR_FILE}"
+	done
+else
+	echo "Please set TOOL and VERSION"
+fi
+```
+* Update `download.php` page
+
+## Post release
+
+* Set version number suffix in `prism/Version.java` back to `dev`
+* git commit src/prism/Version.java -m 'Version info (dev).'
+
+---
 
 ## Building a source distribution
 
@@ -127,11 +174,4 @@ For example, to cross-compile for (older) Intel macOS on a (newer) Arm-based Mac
 make release ARCH=x86_64
 ```
 
-## Publishing a Release
-
-* Push source/binary release files to the web site
-* Update download page
-* Upload new version of online manual (unison)
-* Create a [new GitHub release](https://github.com/prismmodelchecker/prism/releases/new) ("Tag version" is e.g. `v4.8`; no need for "Release title" or description)
-* Set version number suffix in `prism/Version.java` back to `dev`
 
