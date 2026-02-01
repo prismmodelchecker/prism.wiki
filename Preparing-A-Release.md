@@ -68,7 +68,7 @@ fi
 ## Post release
 
 * Set version number suffix in `prism/Version.java` back to `dev`
-* git commit src/prism/Version.java -m 'Version info (dev).'
+* ``git commit src/prism/Version.java -m 'Version info (dev).'``
 
 ---
 
