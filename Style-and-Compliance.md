@@ -1,7 +1,7 @@
 ## Java version
 
-Much of PRISM's codebase is in Java. We currently assume compliance with Java 9.
-Prior to that, we assumed: Java 8 (up until version 4.6), Java 7 (up until version 4.3.1) and Java 6 (up until version 4.2).
+Much of PRISM's codebase is in Java. We currently assume compliance with Java 11.
+Prior to that, we assumed: Java 9 (up until version 4.10.1), Java 8 (up until version 4.6), Java 7 (up until version 4.3.1) and Java 6 (up until version 4.2).
 
 ## Code formatting
 
