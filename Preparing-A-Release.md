@@ -31,7 +31,7 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 
 **2. Build source/binary files and attach as assets**
 
-* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism/actions)
+* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions)
 * Select "Build/publish release binaries (Linux, Mac)"
 * Choose "Run workflow" with "Target tag" set to e.g. `v4.10` and "Upload..." ticked
 * Same for "Build/publish release binaries (Windows)"
