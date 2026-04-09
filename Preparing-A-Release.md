@@ -9,9 +9,6 @@ when building and distributing public releases.
 * Make sure all local changes are `git push`ed and that GitHub CI passed
 * Make sure all commits are documented in `CHANGELOG.txt`
 * Make sure `prism -help` is up-to-date with all commits
-* Add version number and release date to `CHANGELOG.txt`
-* Set new version number in `prism/Version.java`
-* `git commit -a -m 'Version info.' && git push`
 
 **2. Update manual**
 
@@ -20,6 +17,13 @@ when building and distributing public releases.
 * Upload manual from local copy
 * Download local copy (`make doc`) and commit/push (`git add ../manual/ && git commit -m 'Update manual.' && git push`).
 NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local copy, but doing it from the live one seems to work slightly better, even if the new manual goes live slightly too early.
+
+**3. Update version info**
+
+* Add version number and release date to `CHANGELOG.txt`
+* Set new version number in `prism/Version.java`
+* `git commit -a -m 'Version info.' && git push`
+
 
 ## Publishing a public release
 
@@ -36,6 +40,19 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 * Choose "Run workflow" with "Target tag" set to e.g. `v4.10` and "Upload..." ticked
 * Same for "Build/publish release binaries (Windows)"
 * Check files added to release successfully
+
+**1+2. For PRISM-games (new)**
+
+* Create/push new tag, e.g., `git tag v3.2.4 && git push origin v3.2.4`
+* Check GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions) for progress
+* Check release once created at (https://github.com/prismmodelchecker/prism/releases/new) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/releases/new)
+* Paste bulleted list from `CHANGELOG.txt` into description field
+
+* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions)
+* Select "Build/publish release binaries (Windows)"
+* Choose "Run workflow" with "Target tag" set to e.g. `v3.2.4` and "Upload..." ticked
+* Check files added to release successfully
+* Remove draft flag
 
 **3. Update source/binary + web files on web site**
 
