@@ -43,6 +43,13 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 
 * Update `download.php` page
 
+
+## Post release
+
+* Set new version number in `prism/Version.java`: e.g. `src/scripts/bump_version.sh 4.12 dev`
+* ``git commit src/prism/Version.java -m 'Version info (dev).'``
+
+
 ## Optional extra testing of GitHub-built files
 
 * Source distribution (Mac/Linux):
@@ -78,11 +85,6 @@ cd ${TOOL}-${VERSION}-${DISTR}
 ./install.sh
 etc/tests/run.sh
 ```
-
-## Post release
-
-* Set new version number in `prism/Version.java`: e.g. `src/scripts/bump_version.sh 4.12 dev`
-* ``git commit src/prism/Version.java -m 'Version info (dev).'``
 
 ---
 
