@@ -21,7 +21,7 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 **3. Update version info**
 
 * Add version number and release date to `CHANGELOG.txt`
-* Set new version number in `prism/Version.java`
+* Set new version number in `prism/Version.java`: e.g. `src/scripts/bump_version.sh 4.11`
 * `git commit -a -m 'Version info.' && git push`
 
 
@@ -29,57 +29,18 @@ NB: Change `PRISM_MANUAL_WEBSITE` in the `Makefile` to download from the local c
 
 **1. Create GitHub release**
 
-* Create new release for [PRISM](https://github.com/prismmodelchecker/prism/releases/new) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/releases/new)
-* Set (new) "Tag version" to e.g. `v4.10`; no need for "Release title"
-* Paste bulleted list from `CHANGELOG.txt` into description field
-
-**2. Build source/binary files and attach as assets**
-
-* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions)
-* Select "Build/publish release binaries (Linux, Mac)"
-* Choose "Run workflow" with "Target tag" set to e.g. `v4.10` and "Upload..." ticked
-* Same for "Build/publish release binaries (Windows)"
-* Check files added to release successfully
-
-**1+2. For PRISM-games (new)**
-
 * Create/push new tag, e.g., `git tag v3.2.4 && git push origin v3.2.4`
-* Check GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions) for progress
-* Check release once created at (https://github.com/prismmodelchecker/prism/releases/new) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/releases/new)
-* Paste bulleted list from `CHANGELOG.txt` into description field
+* Check progress of triggered build on [PRISM GitHub actions](https://github.com/prismmodelchecker/prism/actions) (or [PRISM-games GitHub actions](https://github.com/prismmodelchecker/prism-games/actions))
+* Check for creation of [PRISM release](https://github.com/prismmodelchecker/prism/releases) (or [PRISM-games release](https://github.com/prismmodelchecker/prism-games/releases))
+* Paste bulleted list from `CHANGELOG.txt` into new release description field
+* Remove release draft flag
 
-* Go to GitHub actions for [PRISM](https://github.com/prismmodelchecker/prism/actions) or [PRISM-games](https://github.com/prismmodelchecker/prism-games/actions)
-* Select "Build/publish release binaries (Windows)"
-* Choose "Run workflow" with "Target tag" set to e.g. `v3.2.4` and "Upload..." ticked
-* Check files added to release successfully
-* Remove draft flag
+**2. Update source/binary + web files on web site**
 
-**3. Update source/binary + web files on web site**
+* In both local and remote `prism-www/dl` directory, e.g.:
+  - `prism-download.sh prism 4.10.1`
+  - `prism-download.sh prism-games 3.2.4`
 
-* In both local and remote `prism-www/dl` directory, set, e.g.:
-```
-TOOL=prism-games
-VERSION=3.2.2
-```
-* Then:
-```
-if [[ -n "$TOOL" && -n "$VERSION" ]]; then
-	DISTRS=("src" "linux64-x86" "linux64-arm" "mac64-x86" "mac64-arm" "win64-x86")
-	for DISTR in "${DISTRS[@]}"; do
-		if [[ "$DISTR" == win* ]]; then
-			DISTR_FILE="${TOOL}-${VERSION}-${DISTR}-installer.exe"
-			DISTR_PERM=755
-		else
-			DISTR_FILE="${TOOL}-${VERSION}-${DISTR}.tar.gz"
-			DISTR_PERM=644
-		fi
-		wget -O "${DISTR_FILE}" "https://github.com/prismmodelchecker/${TOOL}/releases/download/v${VERSION}/${DISTR_FILE}"
-		chmod ${DISTR_PERM} "${DISTR_FILE}"
-	done
-else
-	echo "Please set TOOL and VERSION"
-fi
-```
 * Update `download.php` page
 
 ## Optional extra testing of GitHub-built files
@@ -120,7 +81,7 @@ etc/tests/run.sh
 
 ## Post release
 
-* Set version number suffix in `prism/Version.java` back to `dev`
+* Set new version number in `prism/Version.java`: e.g. `src/scripts/bump_version.sh 4.12 dev`
 * ``git commit src/prism/Version.java -m 'Version info (dev).'``
 
 ---
